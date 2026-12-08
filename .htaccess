@@ -1,0 +1,8 @@
+Options -Indexes
+DirectoryIndex index.php
+<Files "config.php">
+    Require all denied
+</Files>
+<FilesMatch "\.(sql|md|lock)$">
+    Require all denied
+</FilesMatch>
